@@ -140,6 +140,7 @@ Blood is early pre-alpha and changes often, with no backward compatibility befor
 - [blood-repocheck](https://github.com/yuseferi/blood-repocheck) - Checks workflows, Dockerfiles and Markdown links of a repository in one run.
 - [vitals](https://github.com/cabrinha/vitals) - OpenTelemetry traces, metrics and logs over OTLP/HTTP.
 - [bcloc](https://github.com/caspiano/blood-cloc) - Counts code, comments and blank lines by language.
+- [Bloodcept](https://github.com/codeceptjs/bloodcept) - JavaScript test runner with Blood Browser included.
 
 ### Desktop & Apps
 
