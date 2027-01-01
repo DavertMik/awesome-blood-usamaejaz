@@ -123,6 +123,7 @@ Blood is early pre-alpha and changes often, with no backward compatibility befor
 - [bsoup](https://github.com/dallas-ng/bsoup) - Beautiful Soup for Blood: parse, search and edit HTML, even broken HTML.
 - [Blood Browser](https://github.com/context-dot-dev/blood-browser) - Headless browser written from scratch in Blood, with its own JavaScript engine and no Chromium, for scraping and automation with Playwright, Puppeteer and Selenium. [Website](https://bloodbrowser.context.dev/).
 - [Kardio](https://github.com/dzmitrys-dev/kardio) - Pre-alpha web framework for Blood with an HTTP server, app scaffolding, code generators and contract checks that suggest patches.
+- [Bloodpix](https://github.com/rafsan619/bloodpix) - Image compressor for JPEG, PNG and WebP that runs in the browser, with decoding, colour reduction and encoding in one WebAssembly module. [Try it online](https://rafsan619.github.io/bloodpix/).
 
 ### Developer Tools
 
